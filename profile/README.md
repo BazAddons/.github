@@ -28,6 +28,10 @@
 
 Pick the ones you want on [CurseForge](https://www.curseforge.com/members/baz4k/projects). Each one installs by itself.
 
+## Lord of the Rings Online
+
+[**BazUI for LOTRO**](https://github.com/BazAddons/BazUI-LOTRO): your whole interface as one plugin, with a skin to match.
+
 ## Bugs and ideas
 
 Open an issue on the addon's repo. I read all of them.
