@@ -26,7 +26,7 @@
 | <img src="https://bazaddons.com/assets/icons/baztip.webp" width="48"> | [**BazTip**](https://github.com/BazAddons/BazTip) | Tooltips where you want them. |
 | <img src="https://bazaddons.com/assets/icons/wow-fm.webp" width="48"> | [**WoW FM**](https://github.com/BazAddons/WoWFM) | Eight stations. One Azeroth. |
 
-Each addon stands on its own. Install the ones you want from [CurseForge](https://www.curseforge.com/members/baz4k/projects); you don't need any of the others.
+Pick the ones you want on [CurseForge](https://www.curseforge.com/members/baz4k/projects). Each one installs by itself.
 
 ## Bugs and ideas
 
