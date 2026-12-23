@@ -4,7 +4,7 @@
 
 <p align="center">
   World of Warcraft addons that feel like they shipped with the game.<br>
-  I make them for Retail and WoW Forever. They're free, and all the code is here.
+  I make them for WoW Forever. They're free, and all the code is here.
 </p>
 
 <p align="center">
